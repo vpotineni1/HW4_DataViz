@@ -1,7 +1,7 @@
 import streamlit as st
 from PIL import Image
 
-st.set_page_config(page_title="Narrative Viz Tutorial", layout="wide")
+st.set_page_config(page_title="Narrative: HW4", layout="wide")
 
 st.title("Weather Patterns in Seattle")
 st.write(Image.open('images/seattle-weather.jpg'))
